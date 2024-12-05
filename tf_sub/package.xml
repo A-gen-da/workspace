@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>tf_sub</name>
+  <version>0.0.1</version>
+  <description>A ROS2 package for listening to TF frames</description>
+  <maintainer email="your_email@example.com">Your Name</maintainer>
+  <license>Apache License 2.0</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+  <depend>rclpy</depend>
+  <depend>tf2_ros</depend>
+  <exec_depend>tf2_ros</exec_depend>
+</package>
+

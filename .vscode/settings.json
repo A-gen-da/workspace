@@ -1,0 +1,28 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/tony/workspace/wjk_ws/install/witmotion_ros_driver/lib/python3.10/site-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_perception_modules/lib/python3.10/site-packages",
+        "/home/tony/workspace/wjk_ws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages",
+        "/home/tony/workspace/wjk_ws/install/pan_tilt_msgs/local/lib/python3.10/dist-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_xs_modules/lib/python3.10/site-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_xs_msgs/local/lib/python3.10/dist-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_perception_msgs/local/lib/python3.10/dist-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_moveit_interface_msgs/local/lib/python3.10/dist-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_common_modules/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/tony/workspace/wjk_ws/install/witmotion_ros_driver/lib/python3.10/site-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_perception_modules/lib/python3.10/site-packages",
+        "/home/tony/workspace/wjk_ws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages",
+        "/home/tony/workspace/wjk_ws/install/pan_tilt_msgs/local/lib/python3.10/dist-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_xs_modules/lib/python3.10/site-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_xs_msgs/local/lib/python3.10/dist-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_perception_msgs/local/lib/python3.10/dist-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_moveit_interface_msgs/local/lib/python3.10/dist-packages",
+        "/home/tony/workspace/wjk_ws/install/interbotix_common_modules/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}
