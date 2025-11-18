@@ -16,6 +16,7 @@ setup(
     entry_points={
         'console_scripts': [
             'arm_controller = arm_controller.arm_controller:main',
+            # 'arm_controller = arm_controller.move_it:main',
         ],
     },
 )

@@ -24,6 +24,7 @@ class FrameListener(Node):
                 self.base_frame,
                 self.ee_frame,
                 rclpy.time.Time())
+                # rclpy.Duration(5.0))
             self.get_logger().info('Translation: {} \nRotation: {}'.format(t.transform.translation, t.transform.rotation))
         except Exception as e:
             self.get_logger().warn(f"Failed to get transform: {e}")
